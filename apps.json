@@ -1,0 +1,8 @@
+{
+  "settings": {
+    "defaultDelaySeconds": 1.5,
+    "autoCloseSeconds": 3,
+    "logRetentionDays": 30
+  },
+  "apps": []
+}
